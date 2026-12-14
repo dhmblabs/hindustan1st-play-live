@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manch.hindustan1st.com/sitemap.xml
